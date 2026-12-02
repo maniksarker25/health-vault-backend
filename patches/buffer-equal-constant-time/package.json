@@ -1,0 +1,7 @@
+{
+  "name": "buffer-equal-constant-time",
+  "version": "1.0.2",
+  "description": "Drop-in replacement using crypto.timingSafeEqual (original crashes on Node >= 25 where SlowBuffer was removed)",
+  "main": "index.js",
+  "license": "BSD-3-Clause"
+}
